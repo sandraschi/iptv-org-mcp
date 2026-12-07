@@ -71,3 +71,7 @@ playwright-report/
 
 # Assfix working snapshots (regenerable; committed copy lives in docs/assess-reports/)
 reports/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
